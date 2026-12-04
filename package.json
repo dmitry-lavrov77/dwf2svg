@@ -1,0 +1,16 @@
+{
+  "name": "dwf2svg",
+  "version": "1.0.0",
+  "description": "Convert W2D (DWF) drawings to SVG. Port of the Delphi WHIP! viewer SVG export.",
+  "main": "dwf2svg.js",
+  "bin": {
+    "dwf2svg": "dwf2svg.js"
+  },
+  "scripts": {
+    "start": "node dwf2svg.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=14"
+  }
+}
